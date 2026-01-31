@@ -537,7 +537,7 @@ alertmanager:
       slack_configs:
       - channel: "#demo"
         send_resolved: true
-        api_url: 'REMOVED_SLACK_WEBHOOK'   
+        api_url: ''   
         title: "{{ range .Alerts }}[{{ .Status | toUpper }}] {{ .Labels.alertname }}\n{{ end }}"
         text: "{{ range .Alerts }}{{ .Annotations.description }}\n{{ end }}"
 
