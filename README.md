@@ -1,3 +1,7 @@
+Working Screenshot
+<img width="1918" height="959" alt="Screenshot 2026-01-30 191122" src="https://github.com/user-attachments/assets/52518db7-789d-418a-8048-11cc5f41a3d4" />
+
+
 # logging with promtail, loki, grafana
 
 ## steps
